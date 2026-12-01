@@ -61,13 +61,15 @@ export interface Webhook {
     callbackEnabled: boolean;
     /** If true, the execution target can be overwritten per request via '?target=<pool name or user email>' */
     targetOverrideEnabled: boolean;
+    /** If true, webhook requests are placed in the High5 execution queue instead of being dispatched directly. Can be combined with 'callbackEnabled' */
+    queued: boolean;
 }
 
 export type WebhookCreate = Pick<
     Webhook,
     "name" | "target" | "type" | "sub" | "webhookEncryptionSettings" | "securityHeaders" | "networkSettings" | "callbackEnabled"
 > &
-    Partial<Pick<Webhook, "targetOverrideEnabled">>;
+    Partial<Pick<Webhook, "targetOverrideEnabled" | "queued">>;
 
 export type WebhookUpdate = Partial<WebhookCreate> & {
     deleteWebhookEncryptionSettings?: boolean;

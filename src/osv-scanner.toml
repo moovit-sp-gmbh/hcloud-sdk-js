@@ -1,0 +1,31 @@
+# License overrides for the OSS checks workflow (HCLOUD-5363). Each entry was reviewed by hand.
+
+[[PackageOverrides]]
+name = "console-browserify"
+license.override = ["MIT"]
+reason = "verified manually: upstream declares MIT"
+
+[[PackageOverrides]]
+name = "dom-walk"
+license.override = ["MIT"]
+reason = "verified manually: upstream declares MIT"
+
+[[PackageOverrides]]
+name = "glob-to-regexp"
+license.override = ["BSD-2-Clause"]
+reason = "verified manually: upstream declares BSD-2-Clause"
+
+[[PackageOverrides]]
+name = "hogan.js"
+license.override = ["Apache-2.0"]
+reason = "verified manually: upstream declares Apache-2.0"
+
+[[PackageOverrides]]
+name = "querystring-es3"
+license.override = ["MIT"]
+reason = "verified manually: upstream declares MIT"
+
+[[PackageOverrides]]
+name = "svg-tags"
+license.override = ["MIT"]
+reason = "verified manually: upstream declares MIT"
